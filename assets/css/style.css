@@ -1,0 +1,61 @@
+:root{
+  --bg:#0f172a;/* slate-900 */
+  --panel:#111827;/* gray-900 */
+  --muted:#9ca3af;/* gray-400 */
+  --text:#e5e7eb;/* gray-200 */
+  --accent:#3b82f6;/* blue-500 */
+  --danger:#ef4444;/* red-500 */
+  --success:#10b981;/* green-500 */
+  --border:#1f2937;/* gray-800 */
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,'Noto Sans',sans-serif;
+  background:linear-gradient(180deg,#0b1020, #0f172a);
+  color:var(--text);
+}
+.container{max-width:800px;margin:0 auto;padding:24px}
+.app-title{text-align:center;margin:24px 0 16px 0;font-weight:700}
+.card{
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+.form{display:block}
+.form-group{display:flex;flex-direction:column;margin-bottom:12px}
+label{font-size:14px;margin-bottom:6px;color:var(--muted)}
+input{
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid var(--border);
+  background:#0b1222;
+  color:var(--text);
+}
+.btn{
+  display:inline-block;
+  padding:10px 16px;
+  border-radius:8px;
+  border:1px solid transparent;
+  background:var(--accent);
+  color:white;
+  cursor:pointer;
+  transition:transform .06s ease, filter .2s;
+}
+.btn:hover{filter:brightness(1.05)}
+.btn:active{transform:scale(.98)}
+.btn-link{background:transparent;border-color:var(--border);color:var(--text)}
+.muted{color:var(--muted);font-size:14px}
+.alert{padding:10px 12px;border-radius:8px;margin-bottom:12px;border:1px solid var(--border)}
+.alert-error{background:rgba(239,68,68,.08);border-color:#7f1d1d;color:#fecaca}
+.alert-success{background:rgba(16,185,129,.08);border-color:#064e3b;color:#bbf7d0}
+.grid-2{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:720px){.grid-2{grid-template-columns:1fr 1fr}}
+.topbar{background:rgba(17,24,39,.7);border-bottom:1px solid var(--border);backdrop-filter:blur(8px)}
+.flex{display:flex}.between{justify-content:space-between}.center{align-items:center}
+.logo{font-weight:700;letter-spacing:.5px}
+
+
